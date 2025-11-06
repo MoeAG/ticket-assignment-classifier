@@ -1,0 +1,11 @@
+fastapi
+uvicorn[standard]
+python-multipart
+pydantic
+requests
+pandas
+torch
+transformers
+openpyxl
+python-dotenv
+starlette

@@ -9,3 +9,7 @@ transformers
 openpyxl
 python-dotenv
 starlette
+certifi
+beautifulsoup4
+langdetect
+scikit-learn
